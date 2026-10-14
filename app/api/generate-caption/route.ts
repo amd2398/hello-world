@@ -26,7 +26,7 @@ export async function POST(request: Request) {
         const base64Image = Buffer.from(bytes).toString("base64");
 
         const requestData = {
-            model: "gemini-3.8-flash",
+            model: "gemini-3.5-flash-lite",
             contents: [
                 {
                     role: "user",
