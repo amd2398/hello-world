@@ -1,3 +1,4 @@
+
 import LoginButton from "./login-button";
 import { createClient } from "@/lib/supabase-server";
 import ProfileForm from "./profile-form";
@@ -82,37 +83,6 @@ export default async function Home() {
                         >
                             Explore Feed
                         </Link>
-                    </div>
-                </section>
-
-                {/* Account card */}
-                <section className="mx-auto mt-12 max-w-3xl rounded-3xl border border-gray-800 p-8">
-                    <div className="flex flex-wrap items-center justify-between gap-6">
-                        <div>
-                            <p className="text-sm font-bold uppercase tracking-widest text-gray-500">
-                                Your Account
-                            </p>
-
-                            <p className="mt-2 text-xl font-semibold">
-                                {user.email}
-                            </p>
-                        </div>
-
-                        <div className="flex gap-3">
-                            <Link
-                                href="/profile"
-                                className="rounded-xl border border-gray-700 px-5 py-3 font-bold transition hover:bg-gray-900"
-                            >
-                                Profile
-                            </Link>
-
-                            <Link
-                                href="/dashboard"
-                                className="rounded-xl border border-gray-700 px-5 py-3 font-bold transition hover:bg-gray-900"
-                            >
-                                Dashboard
-                            </Link>
-                        </div>
                     </div>
                 </section>
 
